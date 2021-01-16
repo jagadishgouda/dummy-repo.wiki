@@ -1,1 +1,3 @@
-Welcome to the dummy-repo wiki!
+# Jagadishgouda
+## Jagadishgouda
+   ### 1. Jagadishgouda
