@@ -1,2 +1,3 @@
-|sl.nQuestion as Such||Answers|
-|1----||what is the bujet|| around six thousand |
+|sl.no|Question as Such|Answers|
+|-----|----------------|-------|
+|love you vicky|no idont love u | y so|
